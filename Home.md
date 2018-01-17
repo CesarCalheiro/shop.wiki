@@ -3,7 +3,7 @@
 
 
 
-https://github.com/CesarCalheiro/shop/blob/master/img/pizza2.JPG
+(https://github.com/CesarCalheiro/shop/blob/master/img/pizza2.JPG)
 
 
 
